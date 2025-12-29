@@ -1,0 +1,8 @@
+{
+  "name": "SplitLedger",
+  "description": "A mobile-optimized expense tracker to categorize spending from natural language and provide smart financial insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
